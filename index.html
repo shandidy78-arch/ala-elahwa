@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1b1a2c">
+<title>على القهوة</title>
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="description" content="١٢ لعبة مصرية في مكان واحد: المحروسة، المندس، كورة شراب، دومينو، طاولة، بصرة ولودو. العب مع الكمبيوتر أو مع صحابك.">
+<meta property="og:title" content="على القهوة">
+<meta property="og:description" content="١٢ لعبة مصرية في مكان واحد: المحروسة، المندس، كورة شراب، دومينو، طاولة، بصرة ولودو. العب مع الكمبيوتر أو مع صحابك.">
+<meta property="og:image" content="https://shandidy78-arch.github.io/ala-elahwa/cover.png">
+<meta property="og:url" content="https://shandidy78-arch.github.io/ala-elahwa/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css?mxrryonc">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="names"></div>
+<div id="hud" hidden>
+  <div id="prog"><i></i><span>شغل الحارة</span></div>
+  <ul id="list"></ul>
+  <div id="where"></div>
+  <div id="role" hidden></div>
+  <div id="alarm" hidden></div>
+  <button id="bMap" class="sm" aria-label="الخريطة">🗺️</button>
+  <button id="bEm" class="sm" aria-label="حركات">💃</button>
+  <div id="acts">
+    <button id="bSab" class="act red">خرّب</button>
+    <button id="bVent" class="act">البلاعة</button>
+    <button id="bRole" class="act role" hidden>دورك</button>
+    <button id="bKill" class="act red">اضرب</button>
+    <button id="bRep" class="act gold">بلّغ</button>
+    <button id="bUse" class="act">استخدم</button>
+  </div>
+</div>
+<div id="stick" hidden><b></b></div>
+<div id="vig"></div>
+<div id="play"></div>
+<div id="emotes" hidden></div>
+<div id="screen"></div>
+<button id="bGear" class="sm" aria-label="القايمة والإعدادات">⚙️</button>
+<div id="modal" hidden></div>
+<div id="flash"></div>
+<div id="fps" hidden></div>
+<div id="turn" hidden><i aria-hidden="true"></i><b>اللعبة بتتلعب بالعرض</b><span>لف الموبايل، ولو الشاشة ما لفّتش افتح قفل الدوران</span><button id="turnGo" class="btn red">افتح بالعرض</button><button id="turnNo" class="btn flat">كمّل بالطول</button></div>
+<div id="load"><b>على القهوة</b><i></i><span>بنرصّ الكراسي...</span></div>
+<div id="toast" role="status"></div>
+<script src="app.js?mxrryonc"></script>
+</body>
+</html>
