@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>حمّل المحروسة</title>
+<meta name="description" content="المحروسة: مدينة مصرية مفتوحة و١٢ لعبة في مكان واحد. حمّلها على الأندرويد أو الكمبيوتر، أو العبها من المتصفح.">
+<meta name="theme-color" content="#0d0c10">
+<meta property="og:title" content="المحروسة: انزل المدينة">
+<meta property="og:description" content="مدينة مصرية مفتوحة و١٢ لعبة في مكان واحد. أندرويد وكمبيوتر ومتصفح.">
+<meta property="og:image" content="https://shandidy78-arch.github.io/ala-elahwa/cover.png">
+<link rel="icon" href="../icon.png">
+<link rel="preload" href="assets/lalezar.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="page.css?my3qgm5i">
+</head>
+<body class="top">
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header>
+  <a class="logo" href="#run"><img src="assets/logo.svg" alt="المحروسة" width="190" height="77"></a>
+  <nav><a href="#run">المدينة</a><a href="#garage">الجراج</a><a href="#roof">القعدة</a><a href="../">العب من المتصفح</a></nav>
+  <a class="dl sm" href="#get">حمّل اللعبة</a>
+</header>
+
+<main>
+  <section id="run">
+    <div id="worlds" aria-hidden="true"></div>
+    <div class="say">
+      <h1 class="vh">المحروسة</h1>
+      <article class="on"><h2>انزل <br>المحروسة</h2><p>مدينة مصرية مفتوحة، من أول الأهرامات لحد وسط البلد. وكل اللي بتجري فيه هنا متصور من جوه اللعبة.</p></article>
+      <article><h2>اجري في <br>السوق</h2><p>محلات بتبيع بجد، وناس في كل حتة. اشتري اللي ناقصك، أو اشتغل ووصّل زباين.</p></article>
+      <article><h2>انزل <br>الحلبة</h2><p>حلبة المحروسة مستنياك بمدرج مليان. خمس منافسين، وكاس واحد.</p></article>
+      <article><h2>لفّة على <br>الكورنيش</h2><p>المراكب على إيدك الشمال وبرج القاهرة قدامك. اطلعه وشوف البلد كلها من فوق.</p></article>
+      <article><h2>طلعت حرب <br>بالليل</h2><p>وسط البلد ما بتنامش. اجري لحد التمثال، والميدان كله منوّر حواليك.</p></article>
+      <p class="news" role="status" hidden></p>
+      <div class="btns"><a class="dl p" href="https://github.com/shandidy78-arch/ala-elahwa/releases/download/pc-v1.2.0/Al-Mahrousa-Setup.exe">حمّل للكمبيوتر</a><a class="dl a" href="https://github.com/shandidy78-arch/ala-elahwa/releases/download/pc-v1.2.0/ala-elahwa.apk">حمّل للأندرويد</a><a class="dl i" href="../">العب من المتصفح</a></div>
+    </div>
+    <div id="go" role="group" aria-label="اختار المكان">
+      <button aria-pressed="true"><i><img src="assets/giza.webp" alt=""></i><span>الأهرامات</span></button>
+      <button><i><img src="assets/souk.webp" alt=""></i><span>السوق</span></button>
+      <button><i><img src="assets/track.webp" alt=""></i><span>الحلبة</span></button>
+      <button><i><img src="assets/nile.webp" alt=""></i><span>النيل</span></button>
+      <button><i><img src="assets/wust.webp" alt=""></i><span>طلعت حرب</span></button>
+    </div>
+    <p class="hint"></p>
+  </section>
+
+  <section id="garage">
+    <div id="word" aria-hidden="true">البيجو</div>
+    <div class="spec">
+      <article class="on"><h2>البيجو الأجرة</h2><p>أبيض في أسود، زي ما هي في بالك.</p><dl><div><dt>أقصى سرعة</dt><dd>١١٢ <small>كم/س</small></dd></div><div><dt>الطول</dt><dd>٤٫٥ <small>متر</small></dd></div></dl></article>
+      <article><h2>البرق</h2><p>لو سمعت صوتها، تبقى عدّت خلاص.</p><dl><div><dt>أقصى سرعة</dt><dd>١٩٤ <small>كم/س</small></dd></div><div><dt>الطول</dt><dd>٤٫٤ <small>متر</small></dd></div></dl></article>
+      <article><h2>التوك توك</h2><p>أبطأ واحد في الجراج، وبيدخل في أي حتة.</p><dl><div><dt>أقصى سرعة</dt><dd>٥٨ <small>كم/س</small></dd></div><div><dt>الطول</dt><dd>٢٫٧ <small>متر</small></dd></div></dl></article>
+      <article><h2>بوكس الشرطة</h2><p>أحسنلك تشوفه هنا، مش في المراية.</p><dl><div><dt>أقصى سرعة</dt><dd>١٣٧ <small>كم/س</small></dd></div><div><dt>الطول</dt><dd>٤٫٩ <small>متر</small></dd></div></dl></article>
+      <article><h2>الميكروباص</h2><p>فاضي ورا؟ اتنين كمان ونطلع.</p><dl><div><dt>أقصى سرعة</dt><dd>٩٤ <small>كم/س</small></dd></div><div><dt>الطول</dt><dd>٤٫٩ <small>متر</small></dd></div></dl></article>
+      <article><h2>الموتوسيكل</h2><p>بيعدّي من وسط الزحمة والكل واقف.</p><dl><div><dt>أقصى سرعة</dt><dd>١٣٣ <small>كم/س</small></dd></div><div><dt>الطول</dt><dd>٢٫١ <small>متر</small></dd></div></dl></article>
+      <article><h2>النملة</h2><p>صغيرة، وتركن في أي مكان.</p><dl><div><dt>أقصى سرعة</dt><dd>٨٦ <small>كم/س</small></dd></div><div><dt>الطول</dt><dd>٣٫١ <small>متر</small></dd></div></dl></article>
+      <article><h2>الأتوبيس</h2><p>حوالي ١١ متر حديد. خد بالك في اللفة.</p><dl><div><dt>أقصى سرعة</dt><dd>٧٩ <small>كم/س</small></dd></div><div><dt>الطول</dt><dd>١٠٫٨ <small>متر</small></dd></div></dl></article>
+    </div>
+    <div id="next"><button><img src="assets/t_r8.webp" alt=""><span>البرق</span></button><button><img src="assets/t_tuk.webp" alt=""><span>التوك توك</span></button></div>
+    <div id="arrows"><button data-d="-1" aria-label="العربية اللي قبلها"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button><button data-d="1" aria-label="العربية اللي بعدها"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button></div>
+    <p class="hint"></p>
+  </section>
+
+  <section id="roof"><div class="pin">
+    <h2>وآخر اليوم <br>على السطوح</h2>
+    <div class="city"></div>
+    <div class="floor"></div>
+    <svg class="wire" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10Q300 190 600 60T1200 20" fill="none" stroke="#0b0a0c" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
+    <div class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <img class="table" src="assets/table.webp" width="1500" height="1006" alt="تلاتة من شخصيات اللعبة قاعدين بيلعبوا دومينو والكرسي الرابع فاضي" loading="lazy">
+    <div class="end"><h3>مكانك فاضي على الترابيزة</h3><p>دومينو وطاولة وبصرة ولودو. ١٢ لعبة، تلعبها مع صحابك أو مع الكمبيوتر.</p></div>
+  </div></section>
+
+  <section id="get">
+    <h2>حمّلها ببلاش</h2>
+    <p class="lead">من غير إعلانات ومن غير تسجيل حساب. وتلعب إنت على الكمبيوتر وصاحبك على الموبايل في نفس المدينة.</p>
+    <div class="cards">
+      <article class="apk">
+        <h3>أندرويد</h3>
+        <a class="dl" href="https://github.com/shandidy78-arch/ala-elahwa/releases/download/pc-v1.2.0/ala-elahwa.apk">حمّل للأندرويد</a>
+        <p class="meta">ملف APK، ٩٤ ميجا، نسخة ١.٢. أندرويد ٨ أو أحدث.</p>
+        <ol><li>افتح الملف بعد ما ينزل.</li><li>لو الموبايل سألك، اسمح بالتثبيت من المتصفح.</li><li>دوس «تثبيت» وافتح اللعبة.</li></ol>
+      </article>
+      <article class="pc">
+        <h3>كمبيوتر</h3>
+        <a class="dl" href="https://github.com/shandidy78-arch/ala-elahwa/releases/download/pc-v1.2.0/Al-Mahrousa-Setup.exe">حمّل للكمبيوتر</a>
+        <p class="meta">برنامج تثبيت EXE، ٢٦٧ ميجا، نسخة ١.٢.٠. ويندوز ١٠ أو ١١.</p>
+        <ol><li>شغّل الملف بعد ما ينزل.</li><li>لو ويندوز قال إنه مش عارف البرنامج، دوس More info وبعدها Run anyway.</li><li>اختار الفولدر وكمّل، والتحديثات بتوصلك جوه اللعبة.</li></ol>
+      </article>
+      <article class="play">
+        <h3>آيفون وأي جهاز تاني</h3>
+        <a class="dl" href="../">العب من المتصفح</a>
+        <p class="meta">من غير تحميل ولا تثبيت.</p>
+        <p>افتح الصفحة والعب على طول. أول مرة بتاخد وقت لحد ما المدينة تنزل.</p>
+      </article>
+    </div>
+    <footer><span>اللعبة فيها ضرب وسلاح، ومش مناسبة للأطفال.</span><a href="../privacy.html">سياسة الخصوصية</a></footer>
+  </section>
+</main>
+<script src="page.js?my3qgm5i" defer></script>
+</body>
+</html>

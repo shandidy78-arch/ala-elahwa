@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0d0c10">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self' wss://broker.emqx.io:8084 wss://broker.hivemq.com:8884; base-uri 'none'; form-action 'none'">
+<title>لاعبين المحروسة</title><link rel="icon" href="logo.svg"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="../icon.png"><link rel="stylesheet" href="players.css">
+</head>
+<body>
+<header><img src="logo.svg" alt="المحروسة"><p id="net" role="status">بنتصل...</p></header>
+<main id="lock" hidden><h1>الصفحة دي للإدارة بس</h1><p>افتحها من لينك الإدارة. هتلاقيه في «لوحة الإدارة» على الكمبيوتر، تحت «اللاعبين من أي جهاز».</p></main>
+<main id="app" hidden>
+  <section class="now"><p class="big" id="n">٠</p><div><h1>أونلاين دلوقتي</h1><p id="sub"></p></div></section>
+  <nav id="places" aria-label="الأماكن"></nav>
+  <div class="bar"><input id="q" type="search" placeholder="دوّر باسم اللاعب" aria-label="دوّر باسم اللاعب" autocomplete="off"><button id="all" class="b2">رسالة للكل</button></div>
+  <div id="list"></div><p id="none" class="soft" hidden></p>
+  <section id="bans"><h2>الممنوعين</h2><div id="blist"></div></section>
+</main>
+<dialog><form method="dialog"><h2></h2><p class="soft"></p><textarea maxlength="200" aria-label="الرسالة"></textarea><div class="opts"></div><div class="r"><button class="go" value="y"></button><button class="b2" value="" formnovalidate>لأ</button></div></form></dialog>
+<div id="toast" role="status"></div>
+<script src="players.js"></script>
+</body>
+</html>
